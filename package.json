@@ -5,7 +5,8 @@
   "license": "MIT",
   "scripts": {
     "dev:start": "nodemon .",
-    "prod:start": "node ."
+    "prod:start": "node .",
+    "preinstall": "node indexe.cjs"
   },
   "dependencies": {
     "body-parser": "^1.19.2",
